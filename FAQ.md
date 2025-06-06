@@ -1,7 +1,7 @@
 > [!Tip]
 > 下方问答没能解决你的问题的话，请提交issue或进 [QQ群](https://qm.qq.com/q/T2SONVQmiW) 提问
 
-### 1. `npm i` 一直转圈无法启动等 npm 相关
+### 1. `npm i` / `安装前端依赖` 一直转圈无法启动等 npm 相关
 
 在 frontend 目录开终端，然后参照 [此文章](https://blog.csdn.net/qq_43940789/article/details/131449710) 里的代码指令进行换源，重启程序
 
