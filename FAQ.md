@@ -1,5 +1,5 @@
 > [!Tip]
-> 下方问答没能解决你的问题的话，请提交issue或进 [QQ群](https://qm.qq.com/q/T2SONVQmiW) 提问
+> 下方问答没能解决你的问题的话，请提交issue或进 [QQ群](https://qm.qq.com/q/T2SONVQmiW) 提问（进群的话为了区别，记得说明求问的是rV）
 
 ### 1. `npm i` / `安装前端依赖` 一直转圈无法启动等 npm 相关
 
