@@ -46,3 +46,7 @@ CGS 无感适配，除设置配置路径可免去阅读此文，此文意在提�
     └── [aaa](C110) I'm single
         └── [aaa](C110) I'm single.cbz
 ```
+
+> [!Tip]  
+> 假如你有一堆无目录 `.cbz` 想快速整理，把 `.cbz` 的目录结构发给ai，  
+> 让ai仿照`./_本子/[aaa](C110) I'm single`的结构，生成能批量整理cbz可直接运行的 ps1/bat/bash 脚本
